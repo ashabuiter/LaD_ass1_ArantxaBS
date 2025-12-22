@@ -1,0 +1,11 @@
+UTTERANCE, FUNCTION, PAUSE REPLACEMENT, HESITATION CO-OCCURRENCE
+"↑ It was really cute and it was a really nice sunny day ↑ (.) as well.", PLANNING DEVICE, NO REPLACEMENT, NO ADJACENCY
+"=That's really gross.= ", EPISTEMIC MARKER, NO REPLACEMENT, NO ADJACENCY
+"=Yeah. So that was really gross [but it's just]...", PLANNING DEVICE, NO REPLACEMENT, PAUSE ADJACENT
+"↑And actually it was just supposed to be a little walk (.) and then we just (.) like I just ended up going like "Oh do you want (Euro Grill)?"↑", PLANNING DEVICE, NO REPLACEMENT, PAUSE ADJACENT
+"↑ Actually::↑", PLANNING DEVICE, NO REPLACEMENT, NO ADJACENCY
+"((laughs)) [Really?]", EPISTEMIC MARKER, NO REPLACEMENT, PAUSE ADJACENT
+"I think Ryan started to like really:: get close to me.", PLANNING DEVICE, NO REPLACEMENT, NO ADJACENCY
+"↑ So it might actually be a date ↑ with us (.) with Ryan.", PLANNING DEVICE, NO REPLACEMENT, PAUSE ADJACENT
+"↑ No, I'm kidding, he didn't actually have a bad [stomach] like he'd eat anything.↑", PLANNING DEVICE, NO REPLACEMENT, PAUSE ADJACENT
+"Honestly, probably one of his best days, cause then like we said we went for ice cream after.", EPISTEMIC MARKER, NO REPLACEMENT, NO ADJACENCY

@@ -4,24 +4,151 @@
     <pref key="FrameSize">
         <Object class="java.awt.Dimension">800,600</Object>
     </pref>
-    <pref key="FrameLocation">
-        <Object class="java.awt.Point">320,137</Object>
+    <prefList key="ExportTradTranscript.TierOrder">
+        <String>default</String>
+        <String>Shreya</String>
+        <String>Jack</String>
+    </prefList>
+    <pref key="LayoutManager.SelectedTabIndex">
+        <Int>1</Int>
     </pref>
-    <pref key="TimeLineViewer.ZoomLevel">
-        <Float>194.00002</Float>
-    </pref>
+    <prefList key="ExportTradTranscript.HiddenTiers">
+        <String>default</String>
+    </prefList>
     <pref key="LayoutManager.VisibleMultiTierViewer">
         <String>mpi.eudico.client.annotator.viewer.TimeLineViewer</String>
     </pref>
     <pref key="LayoutManager.ControlPanelWidth">
         <Int>120</Int>
     </pref>
+    <prefList key="ExportTradTranscript.selectedTiers">
+        <String>Shreya</String>
+        <String>Jack</String>
+    </prefList>
+    <prefList key="Interlinear.VisibleTiers">
+        <String>default</String>
+        <String>Shreya</String>
+        <String>Jack</String>
+    </prefList>
+    <pref key="TextViewer.TierName">
+        <String>Jack</String>
+    </pref>
     <pref key="MultiTierViewer.ActiveTierName">
         <String>default</String>
     </pref>
-    <prefList key="MultiTierViewer.HiddenTiers"/>
     <pref key="LayoutManager.MediaAreaHeight">
-        <Int>131</Int>
+        <Int>331</Int>
+    </pref>
+    <pref key="SelectionEndTime">
+        <Long>166610</Long>
+    </pref>
+    <pref key="ExportTabDialog.SelectTiersMode">
+        <String>Tier</String>
+    </pref>
+    <prefList key="ExportTabDialog.TierOrder">
+        <String>default</String>
+        <String>Shreya</String>
+        <String>Jack</String>
+    </prefList>
+    <pref key="LayoutManager.CurrentMode">
+        <Int>1</Int>
+    </pref>
+    <prefGroup key="CommentViewer.Columns">
+        <pref key="Sender">
+            <Int>0</Int>
+        </pref>
+        <pref key="Comment">
+            <Int>75</Int>
+        </pref>
+        <pref key="Creation Date">
+            <Int>75</Int>
+        </pref>
+        <pref key="Tier">
+            <Int>75</Int>
+        </pref>
+        <pref key="Modification Date">
+            <Int>75</Int>
+        </pref>
+        <pref key="Recipient">
+            <Int>0</Int>
+        </pref>
+        <pref key="Start Time">
+            <Int>75</Int>
+        </pref>
+        <pref key="Initials">
+            <Int>75</Int>
+        </pref>
+        <pref key="End Time">
+            <Int>75</Int>
+        </pref>
+        <pref key="Thread">
+            <Int>75</Int>
+        </pref>
+    </prefGroup>
+    <prefGroup key="TierFonts"/>
+    <prefList key="ExportTabDialog.selectedTiers">
+        <String>Shreya</String>
+        <String>Jack</String>
+    </prefList>
+    <prefList key="CommentViewer.Columns.Order">
+        <String>Start Time</String>
+        <String>End Time</String>
+        <String>Tier</String>
+        <String>Initials</String>
+        <String>Comment</String>
+        <String>Thread</String>
+        <String>Sender</String>
+        <String>Recipient</String>
+        <String>Creation Date</String>
+        <String>Modification Date</String>
+    </prefList>
+    <pref key="ActiveRecognizerName">
+        <String>BAS - WebMAUS Basic</String>
+    </pref>
+    <pref key="FrameLocation">
+        <Object class="java.awt.Point">320,137</Object>
+    </pref>
+    <pref key="Interlinear.SelectionOnly">
+        <Boolean>false</Boolean>
+    </pref>
+    <pref key="TimeLineViewer.ZoomLevel">
+        <Float>194.00002</Float>
+    </pref>
+    <pref key="SelectionBeginTime">
+        <Long>165890</Long>
+    </pref>
+    <pref key="DetachedEditor.Bounds">
+        <Object class="java.awt.Rectangle">570,300,300,300</Object>
+    </pref>
+    <prefList key="MultiTierViewer.HiddenTiers"/>
+    <prefGroup key="BAS - WebMAUS Basic">
+        <pref key="LANGUAGE">
+            <String>deu-DE</String>
+        </pref>
+        <prefGroup key="TierUrl"/>
+        <pref key="SignalParamName">
+            <String>SIGNAL</String>
+        </pref>
+        <pref key="ServiceName">
+            <String>runMAUSBasic</String>
+        </pref>
+        <pref key="TextParamName">
+            <String>TEXT</String>
+        </pref>
+    </prefGroup>
+    <prefList key="Interlinear.TierOrder">
+        <String>default</String>
+        <String>Shreya</String>
+        <String>Jack</String>
+    </prefList>
+    <pref key="TimeScaleBeginTime">
+        <Long>164552</Long>
+    </pref>
+    <pref key="MediaTime">
+        <Long>165890</Long>
+    </pref>
+    <pref key="ExportTradTranscript.SelectTiersMode">
+        <String>Tier</String>
     </pref>
     <prefGroup key="TierColors">
         <pref key="Shreya">
@@ -40,8 +167,14 @@
         <String>Jack</String>
     </prefList>
     <prefGroup key="TierHighlightColors"/>
-    <pref key="LayoutManager.CurrentMode">
-        <Int>1</Int>
+    <pref key="LayoutManager.SplitPaneDividerLocation">
+        <Int>2</Int>
     </pref>
-    <prefGroup key="TierFonts"/>
+    <prefList key="CommentViewer.Columns.Hidden">
+        <String>Sender</String>
+        <String>Recipient</String>
+    </prefList>
+    <prefList key="ExportTabDialog.HiddenTiers">
+        <String>default</String>
+    </prefList>
 </preferences>

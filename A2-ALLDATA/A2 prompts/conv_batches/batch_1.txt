@@ -1,0 +1,10 @@
+Alright,	STATEMENT
+↑ so (.) how did the day start ? ↑	QUESTION
+(0.5)	SILENCE
+With (.) Ryan.	ANSWER
+Right.	ACKNOWLEDGEMENT
+Mhm.	ACKNOWLEDGEMENT
+↑ It was really cute and it was a really nice sunny day ↑ (.) as well.	STATEMENT
+Yeah.	STATEMENT
+And then,	STATEMENT
+↑ it was kind of cold, ↑	STATEMENT

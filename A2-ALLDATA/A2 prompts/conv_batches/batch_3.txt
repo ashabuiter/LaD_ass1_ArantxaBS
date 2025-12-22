@@ -1,0 +1,10 @@
+=And he did.=	STATEMENT
+((giggles))	EXPRESSIVE
+[Yeah]	ACKNOWLEDGEMENT
+(0.3)	SILENCE
+↑ Uhm ↑ (.)	QUESTION
+yeah, and then I think we just walked to:: one of those big parks, (.) at Klem, (.)	STATEMENT
+and we let Ryan like run loose a bit, right?	QUESTION
+[Mhm.]	ANSWER
+Yeah.	ACKNOWLEDGEMENT
+(0.2)	SILENCE

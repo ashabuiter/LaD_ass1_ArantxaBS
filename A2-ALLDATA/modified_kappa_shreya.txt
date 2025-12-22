@@ -1,0 +1,98 @@
+Output created: 12/06/25 17:18:51
+
+NaN	: a kappa value of "NaN" usually indicates a division by zero
+0	: a kappa value of "0" replaces a value < 0 (negative kappa), as opposed to the value "0.000"
+
+Number of files involved: 2
+Number of selected tiers: 2
+Number of pairs of tiers in the comparison: 1
+Required minimal overlap percentage: 60%
+
+Global results of all files and all tiers:
+value	kappa	kappa_max	raw agreement
+ACKNOWLEDGEMENT	0.8250	1.0000	0.9365
+ANSWER	0.4878	0.4878	0.9683
+CLARIFICATION	0.5468	0.8489	0.9524
+CLOSING	0.0000	0.0000	0.9841
+EMOTIVE	0.0000	0.0000	0.9841
+EXPRESSIVE	0.6500	1.0000	0.9683
+OPENING	0.0000	0.0000	0.9841
+OTHER	0.6903	0.9381	0.9206
+QUESTION	1.0000	1.0000	1.0000
+SILENCE	1.0000	1.0000	1.0000
+STATEMENT	0.8852	0.9617	0.9524
+
+Global kappa values and agreement matrix:
+Overall results (incl. unlinked/unmatched annotations):
+kappa_ipf	kappa_max	raw agreement
+0.7838	0.9214	0.8254
+
+Overall results (excl. unlinked/unmatched annotations):
+kappa (excl.)	kappa_max (excl.)	raw agreement (excl.)
+0.7838	0.9214	0.8254
+
+Overall Agreement Matrix:
+First annotator in the rows, second annotator in the columns
+
+	ACKNOWLEDGEMENT	ANSWER	CLARIFICATION	CLOSING	EMOTIVE	EXPRESSIVE	OPENING	OTHER	QUESTION	SILENCE	STATEMENT	Unmatched	
+ACKNOWLEDGEMENT	26	2	0	0	0	0	0	2	0	0	0	0	
+ANSWER	0	2	0	0	0	0	0	0	0	0	0	0	
+CLARIFICATION	0	0	4	0	0	0	0	0	0	0	4	0	
+CLOSING	2	0	0	0	0	0	0	0	0	0	0	0	
+EMOTIVE	0	0	0	0	0	0	0	0	0	0	0	0	
+EXPRESSIVE	0	0	0	0	2	4	0	0	0	0	0	0	
+OPENING	0	0	0	0	0	0	0	2	0	0	0	0	
+OTHER	2	0	2	0	0	2	0	14	0	0	0	0	
+QUESTION	0	0	0	0	0	0	0	0	2	0	0	0	
+SILENCE	0	0	0	0	0	0	0	0	0	18	0	0	
+STATEMENT	0	2	0	0	0	0	0	0	0	0	34	0	
+Unmatched	0	0	0	0	0	0	0	0	0	0	0	0	
+
+
+Global per value agreement table:
+ACKNOWLEDGEMENT
+26	4
+4	92
+
+ANSWER
+2	4
+0	120
+
+CLARIFICATION
+4	2
+4	116
+
+CLOSING
+0	0
+2	124
+
+EMOTIVE
+0	2
+0	124
+
+EXPRESSIVE
+4	2
+2	118
+
+OPENING
+0	0
+2	124
+
+OTHER
+14	4
+6	102
+
+QUESTION
+2	0
+0	124
+
+SILENCE
+18	0
+0	108
+
+STATEMENT
+34	4
+2	86
+
+End of global results.
+################################################

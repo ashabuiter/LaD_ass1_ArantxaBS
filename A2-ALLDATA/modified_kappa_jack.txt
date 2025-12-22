@@ -1,0 +1,86 @@
+Output created: 12/06/25 17:17:35
+
+NaN	: a kappa value of "NaN" usually indicates a division by zero
+0	: a kappa value of "0" replaces a value < 0 (negative kappa), as opposed to the value "0.000"
+
+Number of files involved: 2
+Number of selected tiers: 2
+Number of pairs of tiers in the comparison: 1
+Required minimal overlap percentage: 60%
+
+Global results of all files and all tiers:
+value	kappa	kappa_max	raw agreement
+ACKNOWLEDGEMENT	0.7246	0.7246	0.9211
+ANSWER	0.4722	1.0000	0.9474
+CLARIFICATION	0.6545	0.6545	0.9737
+CONFIRMATION	0.0000	0.0000	0.9737
+OTHER	1.0000	1.0000	1.0000
+QUESTION	0.6545	0.6545	0.9737
+REQUEST	0.0000	0.0000	0.9474
+SILENCE	1.0000	1.0000	1.0000
+STATEMENT	0.7912	0.7912	0.8947
+
+Global kappa values and agreement matrix:
+Overall results (incl. unlinked/unmatched annotations):
+kappa_ipf	kappa_max	raw agreement
+0.7459	0.7822	0.8158
+
+Overall results (excl. unlinked/unmatched annotations):
+kappa (excl.)	kappa_max (excl.)	raw agreement (excl.)
+0.7459	0.7822	0.8158
+
+Overall Agreement Matrix:
+First annotator in the rows, second annotator in the columns
+
+	ACKNOWLEDGEMENT	ANSWER	CLARIFICATION	CONFIRMATION	OTHER	QUESTION	REQUEST	SILENCE	STATEMENT	Unmatched	
+ACKNOWLEDGEMENT	10	0	0	0	0	0	0	0	0	0	
+ANSWER	0	2	0	0	0	0	2	0	0	0	
+CLARIFICATION	0	0	2	0	0	0	0	0	0	0	
+CONFIRMATION	0	2	0	0	0	0	0	0	0	0	
+OTHER	0	0	0	0	10	0	0	0	0	0	
+QUESTION	0	0	2	0	0	2	0	0	0	0	
+REQUEST	0	0	0	0	0	0	0	0	0	0	
+SILENCE	0	0	0	0	0	0	0	4	0	0	
+STATEMENT	6	0	0	0	0	0	2	0	32	0	
+Unmatched	0	0	0	0	0	0	0	0	0	0	
+
+
+Global per value agreement table:
+ACKNOWLEDGEMENT
+10	6
+0	60
+
+ANSWER
+2	2
+2	70
+
+CLARIFICATION
+2	2
+0	72
+
+CONFIRMATION
+0	0
+2	74
+
+OTHER
+10	0
+0	66
+
+QUESTION
+2	0
+2	72
+
+REQUEST
+0	4
+0	72
+
+SILENCE
+4	0
+0	72
+
+STATEMENT
+32	0
+8	36
+
+End of global results.
+################################################

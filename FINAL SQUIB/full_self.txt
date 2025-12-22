@@ -1,0 +1,8 @@
+UTTERANCE, FUNCTION, PAUSE REPLACEMENT, HESITATION CO-OCCURRENCE
+"=That's really gross.=", EPISTEMIC MARKER, NO REPLACEMENT, NO ADJACENCY 
+"=Yeah. So that was really gross [but it's just]...", EPISTEMIC MARKER, NO REPLACEMENT, NO ADJACENCY	
+"↑ Actually::↑", PLANNING DEVICE, NO REPLACEMENT, NO ADJACENCY 
+"((laughs)) [Really?]", EPISTEMIC MARKER, NO REPLACEMENT, NO ADJACENCY
+"I think Ryan started to like really:: get close to me.", PLANNING DEVICE, NO REPLACEMENT, NO ADJACENCY 
+"↑ So it might actually be a date ↑ with us (.) with Ryan.", EPISTEMIC MARKER, NO REPLACEMENT, NO ADJACENCY
+"↑ No, I'm kidding, he didn't actually have a bad [stomach] like he'd eat anything.↑",	EPISTEMIC MARKER, NO REPLACEMENT, NO ADJACENCY

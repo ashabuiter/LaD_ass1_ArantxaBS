@@ -1,0 +1,4 @@
+UTTERANCE, FUNCTION, PAUSE REPLACEMENT, HESITATION CO-OCCURRENCE
+"↑ It was really cute and it was a really nice sunny day ↑ (.) as well.", EPISTEMIC MARKER, NO REPLACEMENT, NO ADJACENCY 
+"↑And actually it was just supposed to be a little walk (.) and then we just (.) like I just ended up going like "Oh do you want (Euro Grill)?""↑, PLANNING DEVICE, PAUSE REPLACEMENT, NO ADJACENCY 
+"Honestly, probably one of his best days, cause then like we said we went for ice cream after.", PLANNING DEVICE, PAUSE REPLACEMENT, NO ADJACENCY 

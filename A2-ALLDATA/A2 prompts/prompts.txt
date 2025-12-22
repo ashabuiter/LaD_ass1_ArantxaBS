@@ -1,0 +1,21 @@
+Simple prompt: 
+"Classify the provided utterances based on the following scheme:"
+"STATEMENT: Provides information, description, or opinion. QUESTION: Interrogative utterances seeking information. ANSWER: Direct responses to questions. ACKNOWLEDGEMENT: Brief responses that show understanding or agreement. CONFIRMATION: Seeking or providing confirmation. CLARIFICATION: Requests for clarification or checking understanding. REQUEST: Seeks an action, clarification, or response from the interlocutor. OPENING: Utterances that begin conversations or topics. CLOSING: Utterances that end or wrap up a topic. EMOTIVE/EXPRESSIVE: Emotional stance, affective reaction. SILENCE. Pauses in conversation. OTHER: Utterances that don't fit other categories."
+
+Redefined promptv1: 
+"You are an intelligent model to annotate data based on conversations."
+"You will be given different utterances, for each utterance, you must classify it based on the following scheme"
+"STATEMENT: Provides information, description, or opinion. QUESTION: Interrogative utterances seeking information. ANSWER: Direct responses to questions. ACKNOWLEDGEMENT: Brief responses that show understanding or agreement. CONFIRMATION: Seeking or providing confirmation. CLARIFICATION: Requests for clarification or checking understanding. REQUEST: Seeks an action, clarification, or response from the interlocutor. OPENING: Utterances that begin conversations or topics. CLOSING: Utterances that end or wrap up a topic. EMOTIVE/EXPRESSIVE: Emotional stance, affective reaction. SILENCE. Pauses in conversation. OTHER: Utterances that don't fit other categories."
+"One utterance can only have one classification" 
+"For each utterance, you must return the utterance itslef, and the assigned classification."
+
+** extended description for category "OTHER"
+
+Redefined prompt v2:
+"You are an annotation model that classifies conversational utterances according to a fixed dialogue-act scheme."
+"The following instructions are relevant to the task:"
+"You will be given different utterances, for each utterance, you must classify it based on the following scheme"
+"If you are not given a utterance, there is no need to create one"
+"STATEMENT: Provides information, description, or opinion. QUESTION: Interrogative utterances seeking information. ANSWER: Direct responses to questions. ACKNOWLEDGEMENT: Brief responses that show understanding or agreement. CONFIRMATION: Seeking or providing confirmation. CLARIFICATION: Requests for clarification or checking understanding. REQUEST: Seeks an action, clarification, or response from the interlocutor. OPENING: Utterances that begin conversations or topics. CLOSING: Utterances that end or wrap up a topic. EMOTIVE/EXPRESSIVE: Emotional stance, affective reaction. SILENCE. Pauses in conversation, denoted by a number enclosed by parentheses (0.5), (1.3). OTHER: Utterances that don't fit other categories, such as actions enclosed by parentheses "((coughs))" or filler words "Uhm"."
+"One utterance can only have one classification." 
+"For each utterance, you must return the utterance itslef, and the assigned classification."

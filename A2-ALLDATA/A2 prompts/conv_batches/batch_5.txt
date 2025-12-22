@@ -1,0 +1,10 @@
+.hhh (.)	EXPRESSIVE
+↓ So,↓ just weird.	STATEMENT
+↑ Actually::↑	STATEMENT
+(0.5)	SILENCE
+ended up going to bed with a bad stomach that night.	STATEMENT
+(0.3)	STATEMENT
+((laughs)) Yeah.	EXPRESSIVE
+((laughs)) [Really?]	EXPRESSIVE
+Mmm::. ((sarcastic laugh))	EXPRESSIVE
+[Yeah.]	ANSWER

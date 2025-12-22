@@ -1,0 +1,26 @@
+Description of linguistic phenomenon: 
+
+In the analyzed data, it was noted that speakers utilize stance qualifiers mainly at the beginning of turns. Additionally, rather than these being followed by pauses, these items occur instead of pauses. This makes them similar in function to filled pauses, with the difference being that speakers are able to maintain flow and relevance in conversation. 
+
+Following this pattern, the qualifiers maintain their role in stance-marking while being adapted as pragmatic planning tools. Utilizing the aforementioned words, speakers grant themselves a moment to formulate the upcoming segment or utterance in their turn while avoiding silent pauses that could disrupt the flow of the narrative. In this manner, the stance qualifiers in the dataset function as lexical fillers that help maintain the turn while simultaneously promoting engagement and involvement. 
+
+The specific stance qualifiers that will be studied are as follows: really, actually, honestly. 
+
+For all of the given utterances, at each level one of the two labels should be assigned; 
+
+LABEL               DEFINITION							                                                                    EXAMPLE
+
+FUNCTION:
+Planning Device		The item appears where a pause or hesitation would occur;                                               And then:: honestly, I don’t even remember what happened.
+                    	used to buy planning time.		            
+Epistemic Marker	The item expresses stance, attitude, evaluation; not functioning as a filler.		    	            He was really upset about it.
+
+PAUSE REPLACEMENT:  
+Replacement         The item appears without a surrounding pause; it fills the                                              Actually I think it was around seven. (no pause surrounding actually)
+                    slot where a pause would normally occur.     
+No Replacement      The item occurs in a context not associated with hesitation or pauses;                                  It was actually at seven, not six.
+                    its presence does not substitute for a silent pause.
+
+HESITATION CO-OCCURENCE:
+Pause Adjacent      A silent or filled pause occurs immediately before or after the stance qualifier.                       Actually (.), you might be right. 
+No Adjacency        No pause occurs adjacent to the stance qualifier.                                                       Honestly I don’t know.
